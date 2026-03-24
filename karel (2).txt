@@ -1,0 +1,14 @@
+iniciar-programa
+define-nueva-instruccion gire(ag) como
+inicio
+repetir ag veces
+inicio
+gira-izquierda;
+fin;
+fin;
+    inicia-ejecucion
+        {guzman sanchez ana aideth}
+        gire(3);
+        apagate;
+    termina-ejecucion
+finalizar-programa
